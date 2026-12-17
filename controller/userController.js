@@ -1,4 +1,4 @@
-const User = require("../model/userModel.js");
+const User = require("../model/usermodel.js");
 const bcrypt = require("bcryptjs");
 const jwt = require("jsonwebtoken");
 
